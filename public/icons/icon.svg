@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="80" fill="#c0392b"/>
+  <circle cx="256" cy="180" r="90" fill="#fff8f0" opacity="0.95"/>
+  <text x="256" y="215" text-anchor="middle" font-family="serif" font-size="110" fill="#c0392b">🐐</text>
+  <text x="256" y="360" text-anchor="middle" font-family="sans-serif" font-size="58" font-weight="700" fill="white">मासु</text>
+  <text x="256" y="420" text-anchor="middle" font-family="sans-serif" font-size="34" fill="#fdebd0">App</text>
+</svg>
